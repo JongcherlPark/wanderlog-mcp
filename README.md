@@ -1,6 +1,6 @@
 ﻿# wanderlog-mcp
 
-> **JongcherlPark fork** — upstream [wanderlog-mcp](https://github.com/shaikhspeare/wanderlog-mcp) plus Japan travel automation tools. See **[EXTENSIONS.md](./EXTENSIONS.md)** (added in a later commit).
+> **JongcherlPark fork** — upstream [wanderlog-mcp](https://github.com/shaikhspeare/wanderlog-mcp) plus Japan travel automation tools. See **[EXTENSIONS.md](./EXTENSIONS.md)** 
 [![npm](https://img.shields.io/npm/v/wanderlog-mcp)](https://www.npmjs.com/package/wanderlog-mcp)
 [![npm downloads](https://img.shields.io/npm/dm/wanderlog-mcp)](https://www.npmjs.com/package/wanderlog-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
