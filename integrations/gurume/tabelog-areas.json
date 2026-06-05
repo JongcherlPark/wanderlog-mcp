@@ -1,0 +1,18 @@
+﻿uv : Installed 12 packages in 154ms
+At C:\Users\User\AppData\Local\Temp\ps-script-deaae9bf-05dd-4a45-9518-308896562a14.ps1:72 char:145
++ ... H","User"); uv run --with curl_cffi --with beautifulsoup4 --with lxml ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Installed 12 packages in 154ms:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FETCH https://tabelog.com/shizuoka/
+  0 area entries
+FETCH https://tabelog.com/kanagawa/
+  0 area entries
+FETCH https://tabelog.com/yamanashi/
+  0 area entries
+{
+  "shizuoka": {},
+  "kanagawa": {},
+  "yamanashi": {}
+}
