@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "wanderlog": {
+      "command": "npx",
+      "args": ["-y", "wanderlog-mcp"],
+      "env": {
+        "WANDERLOG_COOKIE": "YOUR_CONNECT_SID_COOKIE_VALUE"
+      }
+    },
+    "gmail": {
+      "command": "npx",
+      "args": ["-y", "@shinzolabs/gmail-mcp"]
+    },
+    "gurume": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with", "gurume",
+        "--with", "curl_cffi",
+        "python",
+        "integrations/gurume/gurume_patched.py",
+        "mcp"
+      ]
+    }
+  }
+}
