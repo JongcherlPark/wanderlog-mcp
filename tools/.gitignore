@@ -1,0 +1,12 @@
+node_modules/
+data/
+*.log
+*.txt
+shizuoka-*.json
+enrichment-targets.json
+day-section.*
+*-results.json
+*-apply*.json
+current-trip-dump.txt
+final-trip-dump.txt
+trip-after-changes.txt
